@@ -4,6 +4,7 @@ www.greenometry.org
 ory@greenometry.org
 
 *Designers:* Melissa Wong, Analia Arredondo
+
 *Devs:* Sean Gilliland, Ronald Hamasaki
 
 * http://www.seagill.com/greenometry/greenometry_test[Testing Server]
