@@ -11,6 +11,8 @@ ory@greenometry.org<br>
 * [Information Architecture](https://drive.google.com/file/d/0B76PSJqw2SE1bXh2M29rOTVkV28/view)
 * [Wireframe One](https://xd.adobe.com/view/c7538cb7-f07f-4bb1-b4c6-dc6774e7d07d/)
 * [Wireframe Two](https://drive.google.com/file/d/0B9NMf3etYDHgZW1hTGVfcVF1WDg/view?usp=sharing)
+* [Color Schemes One](https://drive.google.com/file/d/13XpUjZEp-TQBBAcjgnxUuRpHaGyLTeZJ/view?usp=sharing)
+* [Color Schemes Two](https://drive.google.com/file/d/1swN0xg4UUrnz9rOkCAHN5ZkKCC3tVmXe/view?usp=sharing)
 * [Visual Design One](https://xd.adobe.com/view/9c478144-632a-4167-8e06-3a2a1dd8e532/)
 * [Visual Design Two](https://xd.adobe.com/view/12c648bd-8887-40e4-8485-5d78711d2cf4/)
 
